@@ -1,0 +1,7 @@
+# That is the whole dependency list.
+#
+# chatbot.py talks to Ollama over plain HTTP using nothing but the Python
+# standard library - json, urllib, uuid, time. No SDK, no agent framework, no
+# torch. That is deliberate: the KV cache signal we measure is Ollama's own
+# `prompt_eval_duration`, and every wrapper library throws that field away.
+gradio==6.18.0
