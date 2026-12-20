@@ -234,5 +234,6 @@ dist/
 
 # Instructor-only assessments — must NEVER be pushed to GitHub / shared with students.
 # Keep BOTH the folder and the standalone .docx files ignored.
-hexaware-assessment/
+# hexaware-assessment/ is intentionally tracked (committed at user's request, 2026-12-20)
+# hexaware-assessment-*.docx files at repo root stay ignored; the folder contents are tracked
 hexaware-assessment-*.docx
