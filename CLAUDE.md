@@ -58,3 +58,9 @@ Three different client styles appear depending on the day — match the surround
 ## Local models
 
 `models/` holds downloaded HuggingFace weights (`gemma-4-e2b`, `qwen-0.5b`) used by the from-scratch/fine-tuning days. `models/` is gitignored — do not commit `.safetensors`. `day-05/tinylm/` is a minimal transformer implemented from scratch (`src/{attention,model,tokenizer,transformer,train}.py`).
+
+## Project memory
+
+@.claude/memory/session-state.md
+@.claude/memory/architecture.md
+@.claude/memory/gotchas.md
